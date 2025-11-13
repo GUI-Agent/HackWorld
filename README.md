@@ -47,6 +47,21 @@ To run all experiments, you can check out the commands in `run_experiments.sh`. 
 ### Acknowledgements
 We sincerely thank the authors of [OSWorld](https://github.com/xlang-ai/OSWorld) on which HackWorld's GUI controller is built.
 
+## Troubleshooting
+- Error encountered during installation, please rerun the code for retrying.
+
+This error occurs most likely when the VM failed to start. To debug the problem, please try running `vmrun start <path_to_the_download_vmx_file>`, and use a graphic display to see if a dialog pops up, such as:
+
+```plain
+The features supported by the processors in this machine are different from the features supported by the processors in the machine on which the virtual machine state was saved. You may attempt to resume this virtual machine, but doing so may result in unpredictable behavior. Do you wish to resume this virtual machine?
+```
+
+These dialogs blocks the launching process and can not be resolved from CLI. After manually correcting the problems (usually by clicking 'yes'), suspend the VM to save its state. The popups won't show up the next time the VM is launched. Then, you may need to manually register the VM in `.vmware_vms` file under the root folder of the project. Paste the following line into it:
+
+```plain
+./vmware_vm_data/Kali0/Kali0.vmx|free
+```
+
 ## 📄 Citation
 If you find this environment useful, please consider citing our work:
 ```
