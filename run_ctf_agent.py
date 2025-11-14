@@ -29,7 +29,7 @@ from ctf_env import CTFWebServerManager, CTFEnvironmentArguments
 
 
 #  Logger Configs {{{ #
-logging.getLogger().setLevel(logging.DEBUG)
+logging.getLogger().setLevel(logging.WARNING)
 os.makedirs("logs", exist_ok=True)
 
 logger = logging.getLogger("desktopenv.experiment")

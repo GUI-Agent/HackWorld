@@ -3,8 +3,8 @@ model_args:
   action_space: "pyautogui"  # 动作空间类型
   observation_type: "screenshot"  # 观察类型（与命令行参数一致）
   max_trajectory_length: 40      # 最大轨迹长度
-  model_name: "?" 
-  base_url: ?           
+  model_name: "gpt-4o-2024-11-20" 
+  base_url: "http://localhost:56789/v1"
   api_key: dummy 
 
   infer_mode: default       # 推理模式
